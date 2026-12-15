@@ -9,7 +9,7 @@ test('first-run setup, temporary passwords, roles and account changes work end t
     throw new Error('MONGODB_TEST_URI must point to a dedicated test database');
   }
   const [{ User }, { Counter }, { app }] = await Promise.all([
-    import('../src/models/User.js'), import('../src/models/Counter.js'), import('../src/app.js'),
+    import('../models/User.js'), import('../models/Counter.js'), import('../app.js'),
   ]);
   const ensureCollection = async (model) => {
     const exists = await mongoose.connection.db.listCollections({ name: model.collection.name }, { nameOnly: true }).hasNext();

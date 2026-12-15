@@ -10,10 +10,10 @@ test('returns, due collection and void preserve sales and reconcile stock and ba
     throw new Error('MONGODB_TEST_URI must point to a dedicated test database');
   }
   const [{ Category }, { Customer }, { Product }, { Sale }, { Counter }, { ShopSettings }, { createSale }, actions] = await Promise.all([
-    import('../src/models/Category.js'), import('../src/models/Customer.js'),
-    import('../src/models/Product.js'), import('../src/models/Sale.js'),
-    import('../src/models/Counter.js'), import('../src/models/ShopSettings.js'),
-    import('../src/services/sales.js'), import('../src/services/saleActions.js'),
+    import('../models/Category.js'), import('../models/Customer.js'),
+    import('../models/Product.js'), import('../models/Sale.js'),
+    import('../models/Counter.js'), import('../models/ShopSettings.js'),
+    import('../services/sales.js'), import('../services/saleActions.js'),
   ]);
   const suffix = randomUUID();
   const cashier = new mongoose.Types.ObjectId();

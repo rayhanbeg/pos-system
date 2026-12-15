@@ -10,8 +10,8 @@ test('MongoDB reports reconcile a persisted sale and return against its snapshot
     throw new Error('MONGODB_TEST_URI must point to a dedicated test database');
   }
   const [{ Category }, { Product }, { Sale }, { loadReport }] = await Promise.all([
-    import('../src/models/Category.js'), import('../src/models/Product.js'),
-    import('../src/models/Sale.js'), import('../src/services/reporting.js'),
+    import('../models/Category.js'), import('../models/Product.js'),
+    import('../models/Sale.js'), import('../services/reporting.js'),
   ]);
   const suffix = randomUUID();
   const performer = new mongoose.Types.ObjectId();

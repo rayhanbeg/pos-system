@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { buildDashboard, buildReport, reportCsv } from '../src/services/reporting.js';
+import { buildDashboard, buildReport, reportCsv } from '../services/reporting.js';
 
 const productId = '507f1f77bcf86cd799439011';
 const categoryId = '507f1f77bcf86cd799439012';

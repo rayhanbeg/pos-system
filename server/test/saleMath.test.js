@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { allocatePaisa, calculateVatPaisa, lineTotalFromPaisa, proportionalAmount } from '../src/services/saleMath.js';
+import { allocatePaisa, calculateVatPaisa, lineTotalFromPaisa, proportionalAmount } from '../services/saleMath.js';
 import { calculateVatPaisa as clientVat, lineTotalFromPaisa as clientLineTotal } from '../../client/src/utils/saleMath.js';
 
 test('line and VAT calculations round integer paisa values', () => {

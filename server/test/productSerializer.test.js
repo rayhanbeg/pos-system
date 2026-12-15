@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { productResponse } from '../src/services/productSerializer.js';
-import { serializeSale } from '../src/services/saleSerializer.js';
+import { productResponse } from '../services/productSerializer.js';
+import { serializeSale } from '../services/saleSerializer.js';
 
 const product = {
   _id: '507f1f77bcf86cd799439011',

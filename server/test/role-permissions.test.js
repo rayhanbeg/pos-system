@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { requireRole } from '../src/middleware/roles.js';
+import { requireRole } from '../middleware/roles.js';
 
 function invoke(role, allowed) {
   const req = role ? { user: { role } } : {};
